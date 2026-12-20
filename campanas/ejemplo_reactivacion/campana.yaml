@@ -1,0 +1,15 @@
+nombre: ejemplo_reactivacion
+estado: borrador
+chat_nuevo: false
+descripcion: "Campaña de ejemplo (datos 100% sintéticos) para reactivación de clientes inactivos."
+salon: "Estudio Demo"
+audiencia:
+  incluir:
+    - todos
+  excluir:
+    - opt_out
+    - recibio_ultimos_dias: 30
+  limite: 20
+limites:
+  tope_diario: 20
+  cooldown_contacto_dias: 30

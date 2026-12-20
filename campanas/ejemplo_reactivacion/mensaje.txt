@@ -1,0 +1,5 @@
+Hola {nombre}, ¡esperamos que estés muy bien! Te compartimos una invitación especial de {salon} para tu próxima visita. Si no deseas recibir mensajes, responde SALIR.
+---
+¡Hola {nombre}! En {salon} nos encantaría volver a atenderte pronto. Tenemos un beneficio de reactivación para ti. Si prefieres no recibir avisos, responde BAJA.
+---
+Hola {nombre}, hace un tiempo no te vemos por {salon}. Escríbenos si quieres consultar disponibilidad para tu próxima cita. Para darte de baja, responde STOP.
